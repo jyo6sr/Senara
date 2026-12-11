@@ -1,0 +1,31 @@
+# Python and notebook cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Kaggle/generated notebook artifacts
+__results__files/
+*.log
+
+# Generated normalized masks can be recreated from the source dataset
+dataset_audit/phase0/normalized_masks/
+
+# Do not commit the CBIS-DDSM dataset or medical image files
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/settings.json

@@ -1,0 +1,2 @@
+row_number,source_table,step,reason
+1216,calc_train,manifest,roi_mask_not_resolved

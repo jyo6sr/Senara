@@ -1,0 +1,29 @@
+{
+  "input_annotation_rows": 3568,
+  "manifest_rows": 3484,
+  "excluded_rows": 1,
+  "patients": 1566,
+  "rows_by_split": {
+    "train": 2380,
+    "test": 704,
+    "val": 400
+  },
+  "patients_by_split": {
+    "test": 349,
+    "train": 1034,
+    "val": 183
+  },
+  "rows_by_lesion_type": {
+    "calcification": 1815,
+    "mass": 1669
+  },
+  "official_rows_by_split": {
+    "train": 2780,
+    "test": 704
+  },
+  "exclusions_by_reason": {
+    "roi_mask_not_resolved": 1
+  },
+  "split_sha256": "7160dd62c1fd34a0686e8315ee76390f79165c7b1caf3ce820514dfa92ac924c",
+  "second_reviewer_signoff": "PENDING"
+}
